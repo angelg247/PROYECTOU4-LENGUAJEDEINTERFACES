@@ -18,7 +18,7 @@ Sistema de consola en MASM x86 de 32 bits con la biblioteca Irvine32 que simula 
 
 [REPORTE](Reporte_ProyectoU4.pdf)
  
-*Compilación y ejecución
+# Compilación y ejecución
  
 1. Clonar el repositorio:
 ```bash
@@ -28,3 +28,11 @@ git clone https://github.com/<usuario>/<repositorio>.git
 2. Tener instalada la biblioteca Irvine32 en `C:\Irvine`.
 3. Abrir el archivo `.sln` que está dentro de la carpeta `ProyectoU4`.
 4. Verificar que la plataforma seleccionada sea **x86**.
+5.propiedades de **C/C++**:
+   - Generación de código > Comprobaciones básicas en tiempo de ejecución: `Predeterminadas`.
+   - Generación de código > Comprobación de seguridad: `Deshabilitar (/GS-)`.
+   - General > Comprobaciones SDL: `No`.
+   - Avanzadas > Omitir nombre de biblioteca predeterminado: `Sí (/Zl)`.
+6. Copiar `sensor.ini` y `lecturas.csv` a la raíz de una memoria USB.
+7. Compilar con **Ctrl + Shift + B** 
+
