@@ -32,7 +32,7 @@ ARCHIVOS PARA RAÍZ USB
 git clone https://github.com/<usuario>/<repositorio>.git
 ```
  
-2. Abrir el archivo `.sln` que está dentro de la carpeta `ProyectoU4`.
+2. Abrir el archivo `.sln` que está dentro de la carpeta `U4 - ESTACION DE MONITOREO`.
 3. Verificar que la plataforma seleccionada sea **x86**.
 4. propiedades de **C/C++**:
    - Generación de código > Comprobaciones básicas en tiempo de ejecución: `Predeterminadas`.
