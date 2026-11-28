@@ -20,15 +20,6 @@ Sistema de consola en MASM x86 de 32 bits con la biblioteca Irvine32 que simula 
  
 [REPORTE](Reporte_ProyectoU4.pdf)
  
-## Archivos
- 
-| Archivo | Descripción |
-|---|---|
-| [main.asm](main.asm) | Programa principal en ensamblador |
-| [modulo_csv.c](modulo_csv.c) | Función `ArmarLineaCSV` en C (programación híbrida) |
-| [USB/sensor.ini](USB/sensor.ini) | Perfil: nombre del sitio e intervalo en ms |
-| [USB/lecturas.csv](USB/lecturas.csv) | Temperaturas simuladas del sensor |
-| USB/resultados.csv | Lo genera el programa en la memoria |
  
  
 1. Clonar el repositorio:
