@@ -31,7 +31,7 @@ git clone https://github.com/<usuario>/<repositorio>.git
  
 2. Abrir el archivo `.sln` que está dentro de la carpeta `ProyectoU4`.
 3. Verificar que la plataforma seleccionada sea **x86**.
-4.propiedades de **C/C++**:
+4. propiedades de **C/C++**:
    - Generación de código > Comprobaciones básicas en tiempo de ejecución: `Predeterminadas`.
    - Generación de código > Comprobación de seguridad: `Deshabilitar (/GS-)`.
    - General > Comprobaciones SDL: `No`.
