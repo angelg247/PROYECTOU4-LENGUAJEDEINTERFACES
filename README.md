@@ -16,13 +16,14 @@ Sistema de consola en MASM x86 de 32 bits con la biblioteca Irvine32 que simula 
  
 [MÓDULO EN C](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/U4%20-%20Estacion%20de%20monitoreo/U4%20-%20Estacion%20de%20monitoreo/modulo_csv.c)
 
+[REPORTE](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/Reporte_EstacionDeMonitoreo_U4.pdf)
+
 ARCHIVOS PARA RAÍZ USB
 
 [LECTURAS.CSV](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/lecturas.csv)
 
 [SENSOR.INI](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/sensor.ini)
 
-[REPORTE](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/Reporte_EstacionDeMonitoreo_U4.pdf)
  
 # Compilación y ejecución
  
