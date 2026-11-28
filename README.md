@@ -1,4 +1,4 @@
-**# Proyecto U4: Estación de monitoreo (simulada con USB)
+# Proyecto U4: Estación de monitoreo (simulada con USB)
  
 Materia: Lenguajes de Interfaz.
  
@@ -15,12 +15,10 @@ Sistema de consola en MASM x86 de 32 bits con la biblioteca Irvine32 que simula 
 [CÓDIGO](main.asm)
  
 [MÓDULO EN C](modulo_csv.c)
- 
-[USB](USB)
- 
+
 [REPORTE](Reporte_ProyectoU4.pdf)
  
- 
+*Compilación y ejecución
  
 1. Clonar el repositorio:
 ```bash
@@ -29,4 +27,4 @@ git clone https://github.com/<usuario>/<repositorio>.git
  
 2. Tener instalada la biblioteca Irvine32 en `C:\Irvine`.
 3. Abrir el archivo `.sln` que está dentro de la carpeta `ProyectoU4`.
-4. Verificar que la plataforma seleccionada sea **x86**.**
+4. Verificar que la plataforma seleccionada sea **x86**.
