@@ -12,11 +12,15 @@ Integrantes:
   
 Sistema de consola en MASM x86 de 32 bits con la biblioteca Irvine32 que simula una estación de monitoreo de temperatura. El programa espera a que se conecte una memoria USB, busca el perfil `sensor.ini` en su raíz, lee las temperaturas de `lecturas.csv`, las muestra en un renglón fijo de la consola con un color para cada estado y guarda `resultados.csv` en la misma memoria. El armado de cada renglón de resultados lo hace un módulo escrito en C (`modulo_csv.c`), llamado desde ensamblador con `INVOKE` y la convención STDCALL.
  
-[CÓDIGO](main.asm)
+[ESTACION DE MONITOREO](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/U4%20-%20Estacion%20de%20monitoreo/U4%20-%20Estacion%20de%20monitoreo/Main.asm)
  
-[MÓDULO EN C](modulo_csv.c)
+[MÓDULO EN C](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/U4%20-%20Estacion%20de%20monitoreo/U4%20-%20Estacion%20de%20monitoreo/modulo_csv.c)
 
-[REPORTE](Reporte_ProyectoU4.pdf)
+ARCHIVOS PARA RAIZ USB
+[LECTURAS.CSV](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/lecturas.csv)
+[SENSOR.INIT](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/sensor.ini)
+
+[REPORTE](https://github.com/angelg247/PROYECTOU4-LENGUAJEDEINTERFACES/blob/main/Reporte_EstacionDeMonitoreo_U4.pdf)
  
 # Compilación y ejecución
  
@@ -25,14 +29,13 @@ Sistema de consola en MASM x86 de 32 bits con la biblioteca Irvine32 que simula 
 git clone https://github.com/<usuario>/<repositorio>.git
 ```
  
-2. Tener instalada la biblioteca Irvine32 en `C:\Irvine`.
-3. Abrir el archivo `.sln` que está dentro de la carpeta `ProyectoU4`.
-4. Verificar que la plataforma seleccionada sea **x86**.
-5.propiedades de **C/C++**:
+2. Abrir el archivo `.sln` que está dentro de la carpeta `ProyectoU4`.
+3. Verificar que la plataforma seleccionada sea **x86**.
+4.propiedades de **C/C++**:
    - Generación de código > Comprobaciones básicas en tiempo de ejecución: `Predeterminadas`.
    - Generación de código > Comprobación de seguridad: `Deshabilitar (/GS-)`.
    - General > Comprobaciones SDL: `No`.
    - Avanzadas > Omitir nombre de biblioteca predeterminado: `Sí (/Zl)`.
-6. Copiar `sensor.ini` y `lecturas.csv` a la raíz de una memoria USB.
-7. Compilar con **Ctrl + Shift + B** 
+5. Copiar `sensor.ini` y `lecturas.csv` a la raíz de una memoria USB.
+6. Compilar con **Ctrl + Shift + B** 
 
